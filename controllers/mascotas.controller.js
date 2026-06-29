@@ -10,8 +10,7 @@ const getMascotas = async (req, res) => {
 const updateMascotas = async (req, res) => {
   const { id } = req.params;
   const { match } = req.body;
-  console.log(match);
-  console.log(id);
+
   await Mascota.findByIdAndUpdate(id, { match });
 
   res.json({
